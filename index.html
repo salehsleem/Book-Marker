@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Marker</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="container py-5">
+        <h1 class="fs-1 pb-5 mt-3 mb-5 ">Book Marker</h1>
+        <div class="content text-center text-white w-75 m-auto mb-5 pb-5">
+                <h2 class="mb-5">Bookmark your favorite sites</h2>
+                <div class="mb-4">
+                    <label class="fw-bold fs-5 mb-4" for="bookName">Book Name</label>
+                    <input class="form-control p-2" placeholder="Book Mark Name" id="bookName" type="text">
+                </div>
+                <div class="mb-4">
+                    <label class="fw-bold fs-5 mb-4" for="siteName">Site Name</label>
+                    <input class="form-control p-2" placeholder="Book Mark Name" id="siteName" type="text">
+                </div>
+                <button id="addBook" disabled  class="btn btn-primary mb-5">submit</button>
+                <input onkeyup="search(this.value)"  id="searchBook" class="form-control p-2 "  type="text" placeholder="search.....">
+        </div>
+        <table class="table table-striped table-hover w-75 m-auto">
+            <tbody class="text-center" id="tableData">
+               <!-- <tr>
+                    <td>asa\s</td>
+                    <td >
+                        <a href="#" target="_blank">
+                            <button class="btn btn-primary">visit</button>
+                        </a>
+                    </td>
+                    <td >
+                        <button onclick="updateText()" class="btn btn-warning">update</button>
+                    </td>
+                    <td > 
+                        <button onclick="deleteText()" class="btn btn-danger">delete</button>
+                    </td>
+                </tr> -->
+            </tbody>
+        </table>
+        <p class="end p-3 text-white mt-5">© 2019 Bookmarker Inc.</p>
+    </div>
+    
+
+
+
+    <script src="./js/jquery-3.7.1.min.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>

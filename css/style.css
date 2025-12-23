@@ -1,0 +1,10 @@
+body {
+    background-color: #212529;
+}
+h1 {
+    color: #AAAAAA;
+    border-bottom: solid 1px #AAAAAA;
+}
+.end {
+    border-top: 1px solid #AAAAAA;
+}
